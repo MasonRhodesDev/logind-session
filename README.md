@@ -15,6 +15,8 @@ The manager object path `/org/freedesktop/login1` is never a session path. There
 Published from CI on a `v*` tag (`CARGO_REGISTRY_TOKEN` org secret). Do not
 `cargo publish` from a laptop.
 
+The tests start a private bus, so `cargo test` needs `dbus-daemon` on `PATH`.
+
 ```toml
 logind-session = "0.3.0"
 ```
