@@ -12,6 +12,7 @@ pub trait LogindManager {
 
     fn list_inhibitors(&self) -> zbus::Result<Vec<(String, String, String, String, u32, u32)>>;
 
+    #[zbus(name = "GetSessionByPID")]
     fn get_session_by_pid(&self, pid: u32) -> zbus::Result<zbus::OwnedObjectPath>;
 
     fn get_session(&self, session_id: &str) -> zbus::Result<zbus::OwnedObjectPath>;
